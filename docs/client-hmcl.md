@@ -13,6 +13,8 @@ Windows、macOS 和 Linux 使用同一份内含模组的 `.mrpack`。当前预�
 
 ## 导入与启动
 
+> **HMCL 安全更新：** 请使用 [HMCL 3.17.3 或更新的稳定版](https://docs.hmcl.net/changelog/stable.html#hmcl-3-17-3)。已有 26.3 实例请先更新 HMCL，再在支持的平台上用默认设置启动一次，启动器会自动替换受影响的 FreeType 字体库。不必重装整合包或更换游戏版本。
+
 1. 从 [HMCL 官网](https://hmcl.huangyuhui.net/download/)下载对应系统的启动器，并登录拥有 Minecraft Java 版游玩资格的 Microsoft 账号。
 2. 将 `.mrpack` 拖入 HMCL 主窗口，按向导创建独立实例。无需解压、改后缀或放入 `mods/`，不要覆盖已有个人世界的实例。
 3. 等待安装完成，将实例的**游戏 Java**设为 Java 25，可先分配 `4096 MiB` 最大内存。HMCL 自身 Java 与游戏 Java 可以不同，见 [HMCL Java 指南](https://docs.hmcl.net/downloads/java.html)。Apple Silicon 使用 ARM64/AArch64，Intel Mac 与常见 Intel/AMD Windows 电脑使用 x64。
